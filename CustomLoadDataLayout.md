@@ -84,5 +84,5 @@ allprojects {
 	}
 
 dependencies {
-	        implementation 'com.github.dwtanruju123:LoadDataLayout:Tag'
+	        implementation 'com.github.dwtanruju123:LoadDataLayout:1.0.1'
 	}
